@@ -1,30 +1,170 @@
 {
-  "generatedAt": "2026-11-21T02:04:12.809Z",
+  "generatedAt": "2026-11-28T03:17:36.685Z",
   "warnings": [
     {
+      "cafe": "노팅힐 베이커리",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "디데이 하우스",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "홍라드 행궁본점",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "버터앤츄 행궁본점",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "카페메이븐 행궁동본점",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "르디투어 광교",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "아우어베이커리 광교앨리웨이",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
       "cafe": "카페 디아즈",
-      "type": "pet-upgrade",
-      "msg": "애견동반 언급 발견. pet=true 검토."
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "어반벨리801",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "하얀풍차제과점 망포역점",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "런던베이글뮤지엄 수원",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "본누벨 베이커리",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "SETT",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "코울러",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "더블유스타일 보정카페거리점",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "도나스데이 본점",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "고매커피",
+      "type": "api-error",
+      "msg": "fetch failed"
     },
     {
       "cafe": "어 로프 슬라이스 피스",
-      "type": "kid-upgrade",
-      "msg": "아이동반 긍정 키워드 3종 발견. kid=yes 승격 검토."
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "라임그라스",
+      "type": "api-error",
+      "msg": "fetch failed"
     },
     {
       "cafe": "칼리오페",
-      "type": "kid-conflict",
-      "msg": "kid=yes 인데 최신 후기에 '노키즈존' 언급 발견. 정책 변경 여부 확인 필요."
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "카페8794 용인점",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "묵리459",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "포레스트아웃팅스 용인점",
+      "type": "api-error",
+      "msg": "fetch failed"
     },
     {
       "cafe": "카페 아스타나",
-      "type": "kid-conflict",
-      "msg": "kid=yes 인데 최신 후기에 '노키즈존' 언급 발견. 정책 변경 여부 확인 필요."
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "라크드미엘",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "어반리 st 동탄점",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "테라로사 동탄호수점",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "명장시대 봉담",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "애월빵공장 융건릉점",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "빵쌤 화성안녕점",
+      "type": "api-error",
+      "msg": "fetch failed"
     },
     {
       "cafe": "시노퍼",
-      "type": "kid-upgrade",
-      "msg": "아이동반 긍정 키워드 3종 발견. kid=yes 승격 검토."
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "스무시간",
+      "type": "api-error",
+      "msg": "fetch failed"
+    },
+    {
+      "cafe": "바링고빈스",
+      "type": "api-error",
+      "msg": "fetch failed"
     }
   ]
 }

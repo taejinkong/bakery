@@ -1,6 +1,6 @@
 {
   "note": "카페 원본 데이터. blog(블로그 총 포스팅 수)는 scripts/update-data.mjs 가 검색 API(카카오 또는 네이버)로 자동 갱신. buzz/kid/pet/parking/hl 은 수동 큐레이션 필드.",
-  "blogUpdatedAt": "2026-11-21",
+  "blogUpdatedAt": "2026-11-28",
   "source": "kakao",
   "cafes": [
     {
