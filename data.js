@@ -1,7 +1,7 @@
 // 자동 생성 파일 — 직접 수정하지 마세요. (scripts/update-data.mjs 가 재생성)
 // 원본: data/cafes.json, data/chargers.json
 window.CAFE_DATA = {
- "updatedAt": "2026-12-19",
+ "updatedAt": "2026-12-26",
  "source": "kakao",
  "blogScale": 4.19,
  "cafes": [
